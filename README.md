@@ -9,6 +9,29 @@ user and the surrounding environment. mmEgoHand investigates a
 privacy-conscious alternative based on a head-mounted TI IWR6843 mmWave radar
 and a six-channel inertial measurement unit (IMU).
 
+## Research Setting and Novelty
+
+mmEgoHand combines a **head-mounted, egocentric sensing view** with
+**fine-grained hand pose estimation** and **support for both one- and two-hand
+interaction**. It estimates **21 three-dimensional keypoints per hand** from
+radar and IMU signals, then uses the pose sequence for gesture recognition.
+
+![Comparison of frontal and egocentric radar sensing for body and hand perception, highlighting mmEgoHand's head-mounted radar and IMU for one- and two-hand pose estimation](docs/assets/sensing-setup-comparison.png)
+
+*Schematic comparison based on Table 1 of the paper. The figure groups sensing
+systems by viewpoint and target; it is not a quantitative performance comparison.*
+
+- **Compared with egocentric body-sensing systems such as mmEgo and Argus,**
+  mmEgoHand targets articulated hand keypoints and hand-centric interaction,
+  rather than whole-body pose or human mesh reconstruction.
+- **Compared with frontal hand-sensing systems such as mmHand and mm4Arm,**
+  mmEgoHand uses a wearer-relative, head-mounted view and supports both
+  one-handed and two-handed gestures.
+- **IMU-assisted egocentric sensing:** synchronized inertial measurements
+  provide context for natural head motion in the evaluated quasi-stationary
+  conditions. Head mounting alone does not establish robustness to walking,
+  turning, or large-amplitude body motion.
+
 The system uses a two-stage, pose-mediated recognition pipeline:
 
 1. **mmHandPose** fuses radar heatmaps and IMU measurements with an end-to-end
