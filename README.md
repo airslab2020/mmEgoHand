@@ -261,3 +261,17 @@ frame rate, process memory, and CUDA memory where available.
 ## License
 
 Apache License 2.0. See [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).
+
+## Citation
+If the repo helps in your research, please consider cite
+```
+@article{lv2026mmegohand,
+  title = {mmEgoHand: Egocentric Hand Pose Estimation and Gesture Recognition with Head-mounted Millimeter-wave Radar and IMU},
+  author = {Lv, Yizhe and Wang, Zhijian and Zhang, Tingting and Song, Yunpeng and Ding, Han and Han, Jinsong and Wang, Fei},
+  journal = {IEEE Transactions on Mobile Computing},
+  year = {2026},
+}
+```
+
+
+
