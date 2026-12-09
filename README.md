@@ -1,4 +1,4 @@
-# mmEgoHand
+# mmEgoHand / IEEE TMC 2026
 
 Official implementation of **mmEgoHand: Egocentric Hand Pose Estimation and
 Gesture Recognition with Head-mounted Millimeter-wave Radar and IMU**.
